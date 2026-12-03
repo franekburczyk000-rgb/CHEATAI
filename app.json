@@ -1,24 +1,23 @@
 {
   "expo": {
-    "name": "CheatAI-iOS",
-    "slug": "CheatAI-iOS",
+    "name": "CHEAT AI",
+    "slug": "cheat-ai",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
     "ios": {
-      "supportsTablet": true
-    },
-    "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+      "supportsTablet": true,
+      "bundleIdentifier": "pl.cheatai.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Aparat służy do szybkiego skanowania zadań przez CHEAT AI.",
+        "NSPhotoLibraryUsageDescription": "Galeria służy do wybierania zdjęć zadań i zapisywania wykresów.",
+        "NSPhotoLibraryAddUsageDescription": "Pozwala zapisać wygenerowany wykres do galerii."
       }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "plugins": [
+      "expo-camera",
+      "expo-image-picker",
+      "expo-media-library"
+    ]
   }
 }
